@@ -1,0 +1,4 @@
+﻿  MyForm.cpp
+C:\Users\Professional\Desktop\УчебнаяФигня\Proga\graphInter\graphInter\MyForm.cpp(13,15): warning C4551: в вызове функции отсутствует список аргументов
+  MyForm.obj : обнаружен модуль MSIL; для MSIL последовательная компоновка отключена; выполняется полная компоновка
+  graphInter.vcxproj -> C:\Users\Professional\Desktop\УчебнаяФигня\Proga\graphInter\x64\Debug\graphInter.exe

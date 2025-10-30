@@ -1,0 +1,3 @@
+C:\Users\Professional\Desktop\УчебнаяФигня\Proga\graphInter\graphInter\x64\Debug\graphInter.vcxproj.AssemblyReference.cache
+C:\Users\Professional\Desktop\УчебнаяФигня\Proga\graphInter\graphInter\x64\Debug\graphInter.MyForm.resources
+C:\Users\Professional\Desktop\УчебнаяФигня\Proga\graphInter\graphInter\x64\Debug\graphInter.vcxproj.GenerateResource.cache
